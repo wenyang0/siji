@@ -1,0 +1,6 @@
+{
+  "name": "四季小星球 3D Experience",
+  "description": "用 Three.js 构建的会走四季的精致小星球，支持交互式季节轮盘、动态天气粒子、全屏预览与模块化代码解析。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
